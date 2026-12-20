@@ -12,11 +12,12 @@ import { searchBirds, lookupBird } from './lib/lookup.mjs';
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SITE = path.join(ROOT, 'site');
 const PATHS = dataPaths(SITE);
+const REMOVED = path.join(ROOT, 'removed.json'); // ids you removed; the importer will not re-add them
 const config = await readJson(path.join(ROOT, 'config.json'), {});
 const PORT = Number(process.env.PORT || config.port || 4321);
 
 if (process.argv.includes('--import-only')) {
-  const res = await importPhotos({ sourceDir: config.sourceDir, siteDir: SITE, force: process.argv.includes('--force'), log: console.log });
+  const res = await importPhotos({ sourceDir: config.sourceDir, siteDir: SITE, force: process.argv.includes('--force'), skipIds: new Set(await readJson(REMOVED, [])), log: console.log });
   console.log(`added ${res.added.length}, updated ${res.updated.length}, total ${res.total}`);
   if (res.missing.length) console.log(`no longer in source folder: ${res.missing.join(', ')}`);
   process.exit(0);
@@ -129,6 +130,27 @@ api.patch('/photos', (req, res, next) =>
   }).catch(next),
 );
 
+// Remove photos from the site: deletes them from photos.json and deletes the web-sized
+// copies. The original files in your source folder are never touched.
+api.post('/photos/remove', (req, res, next) =>
+  serial(async () => {
+    const ids = req.body?.ids;
+    if (!Array.isArray(ids) || !ids.length || !ids.every((x) => typeof x === 'string' && /^[a-z0-9][a-z0-9-]*$/.test(x))) throw new BadRequest('ids must be a list of photo ids');
+    const photos = await readJson(PATHS.photos, []);
+    const gone = new Set(ids.filter((id) => photos.some((p) => p.id === id)));
+    if (!gone.size) throw new BadRequest('photos not found');
+    await writeJson(PATHS.photos, photos.filter((p) => !gone.has(p.id)));
+    const removed = new Set(await readJson(REMOVED, []));
+    for (const id of gone) {
+      removed.add(id);
+      await fs.rm(path.join(SITE, 'photos', id + '.jpg'), { force: true });
+      await fs.rm(path.join(SITE, 'thumbs', id + '.jpg'), { force: true });
+    }
+    await writeJson(REMOVED, [...removed].sort());
+    res.json({ removed: [...gone] });
+  }).catch(next),
+);
+
 api.put('/species/:key', (req, res, next) =>
   serial(async () => {
     const key = req.params.key;
@@ -167,7 +189,7 @@ api.post('/import', (req, res, next) =>
     await fs.access(config.sourceDir).catch(() => {
       throw new BadRequest(`source folder not found: ${config.sourceDir}`);
     });
-    const result = await importPhotos({ sourceDir: config.sourceDir, siteDir: SITE, force: !!req.body?.force });
+    const result = await importPhotos({ sourceDir: config.sourceDir, siteDir: SITE, force: !!req.body?.force, skipIds: new Set(await readJson(REMOVED, [])) });
     res.json(result);
   }).catch(next),
 );

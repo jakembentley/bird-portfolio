@@ -337,6 +337,28 @@ $('#bulk-species-apply').addEventListener('click', async () => {
   }
 });
 
+// ======================= remove =======================
+async function removePhotos(ids) {
+  const names = ids.map((id) => titleOf(S.photos.find((p) => p.id === id))).slice(0, 3).join(", ");
+  const label = ids.length === 1 ? '"' + names + '"' : ids.length + " photos (" + names + (ids.length > 3 ? ", …" : "") + ")";
+  if (!confirm("Remove " + label + " from the website?\n\nThe web copies are deleted and Import will not bring them back. Your original files are not touched. (To just hide a photo temporarily, use the Hidden checkbox instead.)")) return;
+  try {
+    await api("POST", "/api/photos/remove", { ids });
+    const idx = S.photos.findIndex((p) => p.id === S.active);
+    S.photos = S.photos.filter((p) => !ids.includes(p.id));
+    ids.forEach((id) => S.selected.delete(id));
+    if (ids.includes(S.active)) {
+      S.active = (S.photos[Math.min(idx, S.photos.length - 1)] || {}).id || null;
+      setDirty(false);
+      fillForm();
+    }
+    renderList();
+    toast("Removed " + ids.length + " photo" + (ids.length === 1 ? "" : "s") + ". Push to GitHub to update the live site.");
+  } catch (err) { fail(err); }
+}
+$("#remove-btn").addEventListener("click", () => S.active && removePhotos([S.active]));
+$("#bulk-remove").addEventListener("click", () => S.selected.size && removePhotos([...S.selected]));
+
 // ======================= import =======================
 $('#import-btn').addEventListener('click', async (e) => {
   const btn = e.currentTarget;

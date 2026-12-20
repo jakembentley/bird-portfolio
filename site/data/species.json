@@ -330,5 +330,19 @@
       "redtail",
       "hawk"
     ]
+  },
+  "northern-shoveler": {
+    "common": "Northern shoveler",
+    "scientific": "Spatula clypeata",
+    "family": "Anatidae",
+    "length": "",
+    "wingspan": "",
+    "weight": "",
+    "status": "Least Concern",
+    "habitat": "",
+    "diet": "",
+    "summary": "The northern shoveler, often known simply as the shoveler where other related species do not occur, is a common and widespread duck. It breeds in northern areas of Europe and throughout the Palearctic and across most of North America, and winters in southern Europe, the Indian subcontinent, Southeast Asia, Central America, the Caribbean, and northern South America. It is a rare vagrant to Australia.",
+    "facts": [],
+    "aliases": []
   }
 }

@@ -237,7 +237,7 @@
     "id": "northern-shoveler-2026-12-19",
     "file": "northern_shoveler_2026_12_19.jpg",
     "title": "Northern Shoveler",
-    "species": "",
+    "species": "northern-shoveler",
     "notes": "",
     "featured": false,
     "hidden": false,
@@ -310,50 +310,6 @@
     "width": 2400,
     "height": 1600,
     "sourceMtime": 1797655430642.3472
-  },
-  {
-    "id": "gull-2026-12-18",
-    "file": "gull_2026_12_18.jpg",
-    "title": "Ring-billed Gull Overhead",
-    "species": "ring-billed-gull",
-    "notes": "",
-    "featured": false,
-    "hidden": false,
-    "location": null,
-    "date": "2026-12-18T15:11:07",
-    "camera": {
-      "body": "Canon EOS R10",
-      "lens": "RF100-400mm F5.6-8 IS USM",
-      "focalLength": "236mm",
-      "aperture": "f/7.1",
-      "shutter": "1/250s",
-      "iso": "ISO 100"
-    },
-    "width": 2400,
-    "height": 1600,
-    "sourceMtime": 1797653256865.199
-  },
-  {
-    "id": "house-finch-2026-12-18-2",
-    "file": "house_finch_2026_12_18-2.jpg",
-    "title": "House Finch in the Reeds II",
-    "species": "house-finch",
-    "notes": "",
-    "featured": false,
-    "hidden": false,
-    "location": null,
-    "date": "2026-12-18T14:41:41",
-    "camera": {
-      "body": "Canon EOS R10",
-      "lens": "RF100-400mm F5.6-8 IS USM",
-      "focalLength": "400mm",
-      "aperture": "f/8",
-      "shutter": "1/250s",
-      "iso": "ISO 250"
-    },
-    "width": 2400,
-    "height": 1600,
-    "sourceMtime": 1797655650411.579
   },
   {
     "id": "house-finch-2026-12-18",
@@ -441,7 +397,11 @@
     "notes": "",
     "featured": false,
     "hidden": false,
-    "location": null,
+    "location": {
+      "name": "Prospect Park, Boathouse",
+      "lat": 40.661194,
+      "lng": -73.965657
+    },
     "date": "2026-12-18T08:07:38",
     "camera": {
       "body": "Canon EOS R10",
