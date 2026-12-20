@@ -45,7 +45,7 @@ async function load() {
 // ---------- hero / site text ----------
 function renderSite() {
   const s = state.site;
-  const title = s.title || 'Field Notes';
+  const title = s.title || 'bluejakes';
   document.title = `${title} · Bird Photography`;
   $('#brand').textContent = title;
   $('#site-title').textContent = title;
@@ -269,9 +269,11 @@ function step(d) {
   renderLightbox();
 }
 
+let lbMap = null;
 function renderLightbox() {
   const p = lbList[state.lbIndex];
   if (!p) return;
+  if (lbMap) { lbMap.remove(); lbMap = null; }
   const img = $('#lb-img');
   img.src = thumb(p); // show the cached thumb instantly, then swap in the full image
   const hi = new Image();
@@ -295,6 +297,7 @@ function renderLightbox() {
     h('div', {}, h('h2', { text: titleOf(p) }), s?.scientific ? h('div', { class: 'sci', text: s.scientific }) : null),
     p.notes ? h('p', { class: 'notes', text: p.notes }) : null,
     h('dl', { class: 'meta' }, ...meta.flatMap(([k, v]) => [h('dt', { text: k }), h('dd', { text: v })])),
+    hasLoc(p) && window.L ? h('div', { id: 'lb-map', role: 'img', 'aria-label': `Map showing ${locName(p)}` }) : null,
     hasLoc(p)
       ? h(
           'div',
@@ -317,6 +320,14 @@ function renderLightbox() {
     c.body ? h('p', { class: 'gearline', text: [c.body, c.lens, settings].filter(Boolean).join(' · ') }) : null,
     lbList.length > 1 ? h('p', { class: 'gearline', text: `${state.lbIndex + 1} / ${lbList.length}` }) : null,
   ].filter(Boolean));
+
+  if (hasLoc(p) && window.L) {
+    const ll = [p.location.lat, p.location.lng];
+    lbMap = L.map('lb-map', { scrollWheelZoom: false, attributionControl: true }).setView(ll, 15);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, className: 'dark-tiles', attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(lbMap);
+    L.marker(ll, { title: locName(p) }).addTo(lbMap);
+    setTimeout(() => lbMap && lbMap.invalidateSize(), 0);
+  }
 }
 
 function wireLightbox() {

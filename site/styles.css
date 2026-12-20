@@ -201,3 +201,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; letter-spacing: -0.01e
 
 /* OpenStreetMap tiles, recolored to sit in the dark theme */
 .dark-tiles { filter: invert(1) hue-rotate(180deg) brightness(.82) contrast(.92) saturate(.45); }
+
+/* mini map in the photo detail panel */
+#lb-map { height: 190px; border-radius: 8px; border: 1px solid var(--line-strong); overflow: hidden; flex: none; }
