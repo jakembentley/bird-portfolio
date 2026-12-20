@@ -58,6 +58,8 @@ function renderSite() {
     $('#contact').replaceChildren(href ? h('a', { href, text: c, target: href.startsWith('http') ? '_blank' : null, rel: 'noopener' }) : c);
   }
 
+  wireContactForm(s.contactForm);
+
   const speciesCount = new Set(state.photos.map((p) => p.species).filter(Boolean)).size;
   const places = new Set(state.photos.filter(hasLoc).map(locKey)).size;
   const stats = [
@@ -84,6 +86,34 @@ function renderSite() {
     cap.textContent = [titleOf(pick), locName(pick)].filter(Boolean).join(' · ');
     cap.onclick = () => openLightbox(pick.id, state.photos);
   }
+}
+
+// ---------- contact form ----------
+function wireContactForm(endpoint) {
+  const form = $('#contact-form');
+  if (!/^https:\/\/formspree\.io\/f\/[A-Za-z0-9]+$/.test(endpoint || '')) { form.hidden = true; return; }
+  form.hidden = false;
+  const status = $('#cform-status');
+  const btn = form.querySelector('button');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    status.className = 'cstatus';
+    if (!form.reportValidity()) return;
+    btn.disabled = true;
+    status.textContent = 'Sending…';
+    try {
+      const res = await fetch(endpoint, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
+      if (!res.ok) throw new Error(String(res.status));
+      form.reset();
+      status.textContent = 'Thanks! Your message was sent.';
+      status.classList.add('ok');
+    } catch {
+      status.textContent = 'Sorry, that did not go through. Please try again in a moment.';
+      status.classList.add('err');
+    } finally {
+      btn.disabled = false;
+    }
+  });
 }
 
 // ---------- gallery ----------

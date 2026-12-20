@@ -480,12 +480,12 @@ $("#add-bird").addEventListener("click", () => {
 // ======================= site tab =======================
 const siteForm = $('#site-form');
 function fillSite() {
-  for (const f of ['title', 'tagline', 'photographer', 'about', 'contact']) siteForm[f].value = S.site[f] || '';
+  for (const f of ['title', 'tagline', 'photographer', 'about', 'contact', 'contactForm']) siteForm[f].value = S.site[f] || '';
 }
 siteForm.addEventListener('submit', async (e) => {
   e.preventDefault();
   const body = {};
-  for (const f of ['title', 'tagline', 'photographer', 'about', 'contact']) body[f] = siteForm[f].value;
+  for (const f of ['title', 'tagline', 'photographer', 'about', 'contact', 'contactForm']) body[f] = siteForm[f].value;
   try {
     S.site = await api('PUT', '/api/site', body);
     toast('Site text saved');

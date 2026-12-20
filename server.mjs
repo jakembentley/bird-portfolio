@@ -74,6 +74,12 @@ function cleanSpecies(body) {
   return out;
 }
 
+function cleanFormUrl(v) {
+  const url = str(v, 200, 'contact form URL');
+  if (url && !/^https:\/\/formspree\.io\/f\/[A-Za-z0-9]+$/.test(url)) throw new BadRequest('contact form URL must look like https://formspree.io/f/abcdwxyz');
+  return url;
+}
+
 function cleanSite(body) {
   return {
     title: str(body.title ?? '', 120, 'title'),
@@ -81,6 +87,7 @@ function cleanSite(body) {
     photographer: str(body.photographer ?? '', 120, 'photographer'),
     about: str(body.about ?? '', 4000, 'about'),
     contact: str(body.contact ?? '', 240, 'contact'),
+    contactForm: cleanFormUrl(body.contactForm ?? ''),
   };
 }
 
