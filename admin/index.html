@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Admin</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header class="bar">
+    <strong>Portfolio Admin</strong>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="photos" aria-selected="true">Photos</button>
+      <button role="tab" data-tab="species" aria-selected="false">Species</button>
+      <button role="tab" data-tab="site" aria-selected="false">Site text</button>
+    </nav>
+    <div class="bar-right">
+      <button id="import-btn" class="btn" type="button" title="Scan the source folder for new or re-edited photos">Import new photos</button>
+      <a class="btn ghost" href="/" target="_blank">View site ↗</a>
+    </div>
+  </header>
+
+  <!-- ================= PHOTOS ================= -->
+  <section class="tab" id="tab-photos">
+    <aside class="list-pane">
+      <div class="list-tools">
+        <input id="photo-search" type="search" placeholder="Search title, species, place…">
+        <select id="photo-filter" aria-label="Filter photos">
+          <option value="all">All photos</option>
+          <option value="noloc">Missing location</option>
+          <option value="nospecies">No species</option>
+          <option value="featured">Featured</option>
+          <option value="hidden">Hidden</option>
+        </select>
+        <label class="selall"><input type="checkbox" id="select-all"> Select all shown</label>
+      </div>
+      <ul class="photo-list" id="photo-list"></ul>
+    </aside>
+
+    <div class="edit-pane">
+      <div class="editor" id="editor">
+        <div class="preview"><img id="ed-img" alt=""></div>
+        <form id="photo-form" class="form" autocomplete="off">
+          <div class="meta-line" id="ed-meta"></div>
+          <label>Title <input name="title" id="ed-title" maxlength="200"></label>
+          <label>Species
+            <select name="species" id="ed-species"></select>
+            <button type="button" class="linkbtn" id="add-bird">Bird not in the list? Look it up and add it</button>
+          </label>
+          <label>Notes / caption <textarea name="notes" id="ed-notes" rows="3" maxlength="4000" placeholder="A line about the moment, behavior, light…"></textarea></label>
+          <div class="checks">
+            <label><input type="checkbox" name="featured" id="ed-featured"> Featured (can appear as the homepage hero)</label>
+            <label><input type="checkbox" name="hidden" id="ed-hidden"> Hidden from the public site</label>
+          </div>
+          <fieldset class="loc">
+            <legend>Location</legend>
+            <label>Place name <input name="locname" id="ed-locname" maxlength="200" placeholder="e.g. Lullwater, Prospect Park"></label>
+            <div class="latlng">
+              <label>Latitude <input name="lat" id="ed-lat" inputmode="decimal"></label>
+              <label>Longitude <input name="lng" id="ed-lng" inputmode="decimal"></label>
+              <button type="button" class="btn ghost small" id="clear-loc">Clear</button>
+            </div>
+            <p class="hint">Click the map, drag the pin, search for a place, or pick a saved place below.</p>
+            <div class="places" id="places"></div>
+          </fieldset>
+          <div class="actions">
+            <button type="submit" class="btn primary" id="save-btn">Save photo</button>
+            <span class="dirty" id="dirty" hidden>Unsaved changes</span>
+          </div>
+        </form>
+      </div>
+
+      <div class="map-pane">
+        <form class="geo" id="geo-form">
+          <input id="geo-q" type="search" placeholder="Search a place (e.g. Prospect Park Boathouse)">
+          <button class="btn" type="submit">Search</button>
+        </form>
+        <ul class="geo-results" id="geo-results" hidden></ul>
+        <div id="admin-map"></div>
+        <div class="bulk" id="bulk" hidden>
+          <span id="bulk-count"></span>
+          <button type="button" class="btn primary" id="bulk-apply">Apply this location to selected</button>
+          <select id="bulk-species" aria-label="Set species for selected"></select>
+          <button type="button" class="btn" id="bulk-species-apply">Set species</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SPECIES ================= -->
+  <section class="tab" id="tab-species" hidden>
+    <aside class="list-pane">
+      <div class="list-tools">
+        <form id="lookup-form" class="geo" style="padding:0;border:0;background:none">
+          <input id="lookup-q" type="search" placeholder="Look up any bird (e.g. wood thrush)">
+          <button class="btn primary" type="submit">Look up</button>
+        </form>
+        <ul class="lookup-results" id="lookup-results" hidden></ul>
+        <button class="btn" type="button" id="new-species">+ Blank species</button>
+      </div>
+      <ul class="species-list" id="species-list"></ul>
+    </aside>
+    <div class="species-pane">
+      <form id="species-form" class="form wide" autocomplete="off">
+        <div class="grid2">
+          <label>ID <input name="key" id="sp-key" pattern="[a-z0-9][a-z0-9\-]*" required placeholder="e.g. song-sparrow"></label>
+          <label>Common name <input name="common" required maxlength="120"></label>
+          <label>Scientific name <input name="scientific" maxlength="120"></label>
+          <label>Family <input name="family" maxlength="160"></label>
+          <label>Length <input name="length" maxlength="60" placeholder="5–6 in"></label>
+          <label>Wingspan <input name="wingspan" maxlength="60"></label>
+          <label>Weight <input name="weight" maxlength="60"></label>
+          <label>Conservation status <input name="status" maxlength="80" placeholder="Least Concern"></label>
+        </div>
+        <label>Summary <textarea name="summary" rows="3" maxlength="1200"></textarea></label>
+        <label>Habitat <textarea name="habitat" rows="2" maxlength="600"></textarea></label>
+        <label>Diet <textarea name="diet" rows="2" maxlength="600"></textarea></label>
+        <label>Facts <span class="hint">(one per line)</span><textarea name="facts" rows="6"></textarea></label>
+        <label>Filename keywords <span class="hint">(comma-separated; used to auto-tag newly imported photos, e.g. "titmouse")</span><input name="aliases"></label>
+        <div class="actions">
+          <button type="submit" class="btn primary">Save species</button>
+          <button type="button" class="btn danger" id="delete-species">Delete</button>
+          <span class="hint" id="sp-usage"></span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= SITE ================= -->
+  <section class="tab" id="tab-site" hidden>
+    <form id="site-form" class="form site-form" autocomplete="off">
+      <label>Site title <input name="title" maxlength="120"></label>
+      <label>Tagline <input name="tagline" maxlength="240"></label>
+      <label>Photographer name <span class="hint">(shown in the footer)</span><input name="photographer" maxlength="120"></label>
+      <label>About <textarea name="about" rows="6" maxlength="4000"></textarea></label>
+      <label>Contact <span class="hint">(email or link, optional)</span><input name="contact" maxlength="240"></label>
+      <div class="actions"><button type="submit" class="btn primary">Save site text</button></div>
+    </form>
+  </section>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="admin.js" type="module"></script>
+</body>
+</html>

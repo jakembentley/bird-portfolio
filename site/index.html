@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Field Notes · Bird Photography</title>
+  <meta name="description" content="A bird photography portfolio with locations and field-guide notes for every species.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" id="brand">Field Notes</a>
+    <nav>
+      <a href="#gallery">Gallery</a>
+      <a href="#map">Map</a>
+      <a href="#guide">Field Guide</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="hero">
+      <img class="hero-img" id="hero-img" alt="">
+      <div class="hero-shade"></div>
+      <div class="hero-text">
+        <p class="eyebrow">Bird photography</p>
+        <h1 id="site-title">Field Notes</h1>
+        <p class="tagline" id="site-tagline"></p>
+        <dl class="stats" id="stats"></dl>
+      </div>
+      <button class="hero-caption" id="hero-caption" type="button"></button>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="section-head">
+        <h2>Gallery</h2>
+        <div class="chips" id="filters" role="toolbar" aria-label="Filter by species"></div>
+      </div>
+      <div class="masonry" id="grid"></div>
+    </section>
+
+    <section class="section" id="map">
+      <div class="section-head">
+        <h2>Where they were found</h2>
+        <p class="muted" id="map-note"></p>
+      </div>
+      <div class="map-wrap">
+        <div id="leaflet"></div>
+        <div class="map-empty" id="map-empty" hidden>
+          <p>Locations are on their way. Pins will appear here as they're added.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="guide">
+      <div class="section-head">
+        <h2>Field Guide</h2>
+        <p class="muted">Every species in the portfolio, with notes worth knowing.</p>
+      </div>
+      <div class="guide" id="guide-grid"></div>
+    </section>
+
+    <section class="section about" id="about">
+      <h2>About</h2>
+      <p id="about-text"></p>
+      <p class="muted" id="gear"></p>
+      <p id="contact"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span id="footer-name"></span>
+    <span class="muted">Species notes adapted from the Cornell Lab of Ornithology's <a href="https://www.allaboutbirds.org/" target="_blank" rel="noopener">All About Birds</a>.</span>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <div class="lb-stage">
+      <button class="lb-nav lb-prev" id="lb-prev" type="button" aria-label="Previous photo">‹</button>
+      <img id="lb-img" alt="">
+      <button class="lb-nav lb-next" id="lb-next" type="button" aria-label="Next photo">›</button>
+    </div>
+    <aside class="lb-panel" id="lb-panel"></aside>
+    <button class="lb-close" id="lb-close" type="button" aria-label="Close">×</button>
+  </dialog>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="app.js" type="module"></script>
+</body>
+</html>

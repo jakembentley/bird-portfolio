@@ -1,0 +1,334 @@
+{
+  "barred-owl": {
+    "common": "Barred Owl",
+    "scientific": "Strix varia",
+    "family": "Owls (Strigidae)",
+    "length": "17–20 in",
+    "wingspan": "39–43 in",
+    "weight": "1–2.3 lb",
+    "status": "Least Concern",
+    "habitat": "Mature, mixed forests near water: swamps, river bottoms and large wooded parks.",
+    "diet": "Mostly small mammals such as mice, voles and squirrels, plus frogs, crayfish and birds.",
+    "summary": "A big, round-headed owl with soft brown-and-white barring and dark, soulful eyes. Often roosts in plain sight during the day, dozing close to a trunk.",
+    "facts": [
+      "Its call is famously rendered as \"Who cooks for you? Who cooks for you-all?\"",
+      "It's one of very few eastern owls with dark brown eyes; most others have yellow eyes.",
+      "Barred Owls don't migrate, and pairs tend to stay in the same territory for years.",
+      "Over the last century they've spread west into the Pacific Northwest, where they now compete with the threatened Spotted Owl."
+    ],
+    "aliases": [
+      "owl"
+    ]
+  },
+  "blue-jay": {
+    "common": "Blue Jay",
+    "scientific": "Cyanocitta cristata",
+    "family": "Crows and Jays (Corvidae)",
+    "length": "10–12 in",
+    "wingspan": "13–17 in",
+    "weight": "2.5–3.5 oz",
+    "status": "Least Concern",
+    "habitat": "Forest edges, oak woods, parks and suburban yards.",
+    "diet": "Acorns, nuts and seeds, plus insects; occasionally eggs or nestlings.",
+    "summary": "A loud, crested, intelligent member of the crow family, as known for its voice as for its color.",
+    "facts": [
+      "Their blue isn't a pigment: it comes from the structure of the feathers scattering light. Crush a blue feather and it looks brown.",
+      "Blue Jays often mimic hawk calls, especially the Red-shouldered Hawk’s, possibly to warn other jays or scare off competition at feeders.",
+      "They bury thousands of acorns each fall, and the ones they forget help oak forests spread.",
+      "Like other corvids, they're highly social and remember where they've cached food."
+    ],
+    "aliases": []
+  },
+  "mallard": {
+    "common": "Mallard",
+    "scientific": "Anas platyrhynchos",
+    "family": "Ducks, Geese and Swans (Anatidae)",
+    "length": "20–26 in",
+    "wingspan": "32–37 in",
+    "weight": "2.2–2.9 lb",
+    "status": "Least Concern",
+    "habitat": "Almost any shallow fresh water: ponds, lakes, park lakes and marshes.",
+    "diet": "Dabbles for aquatic plants, seeds, snails and insects; tips up rather than diving.",
+    "summary": "The familiar dabbling duck. Females are mottled brown with an orange-and-black bill, well camouflaged for sitting on a nest.",
+    "facts": [
+      "Only female Mallards make the classic loud \"quack\"; males give a quieter, raspy call.",
+      "Nearly all domestic duck breeds descend from the Mallard.",
+      "Both sexes have a bright blue-violet wing patch (the speculum) bordered in white.",
+      "Mallards readily hybridize with other duck species, which can make odd-looking park ducks hard to identify."
+    ],
+    "aliases": []
+  },
+  "fox-sparrow": {
+    "common": "Fox Sparrow",
+    "scientific": "Passerella iliaca",
+    "family": "New World Sparrows (Passerellidae)",
+    "length": "6–7.5 in",
+    "wingspan": "10.5–11.5 in",
+    "weight": "0.9–1.6 oz",
+    "status": "Least Concern",
+    "habitat": "Breeds in northern boreal thickets; winters in dense undergrowth, woodland edges and park leaf litter.",
+    "diet": "Seeds, insects and other invertebrates scratched up from the ground.",
+    "summary": "A large, chunky sparrow with rich rusty-red tones and heavy streaking, named for its fox-colored plumage.",
+    "facts": [
+      "It forages with a \"double-scratch\": a little hop forward and back, kicking aside leaves with both feet at once.",
+      "There are four distinct groups (Red, Sooty, Slate-colored and Thick-billed) that some ornithologists consider separate species.",
+      "In the Northeast it's mainly a winter and migration visitor, heading to Canada and Alaska to breed.",
+      "Its song is a rich, whistled warble, one of the most musical of any sparrow."
+    ],
+    "aliases": []
+  },
+  "ring-billed-gull": {
+    "common": "Ring-billed Gull",
+    "scientific": "Larus delawarensis",
+    "family": "Gulls, Terns and Skimmers (Laridae)",
+    "length": "17–21 in",
+    "wingspan": "44–49 in",
+    "weight": "11–25 oz",
+    "status": "Least Concern",
+    "habitat": "Lakes, rivers, coasts, and very often parking lots, fields and parks far from the sea.",
+    "diet": "Fish, insects, earthworms, grain and a lot of human food scraps.",
+    "summary": "A medium-sized gull with a black ring around its yellow bill, black wingtips with white spots, and yellowish legs.",
+    "facts": [
+      "Ring-billed Gulls take three years to reach full adult plumage, looking different each year along the way.",
+      "Hunting and the feather trade nearly wiped them out in the late 1800s; they've since become one of North America's most common gulls.",
+      "Many return to the same colony to nest year after year, often to nearly the same spot.",
+      "Despite the \"seagull\" image, most of them breed inland, around the Great Lakes and northern prairies."
+    ],
+    "aliases": [
+      "gull"
+    ]
+  },
+  "great-blue-heron": {
+    "common": "Great Blue Heron",
+    "scientific": "Ardea herodias",
+    "family": "Herons, Egrets and Bitterns (Ardeidae)",
+    "length": "38–54 in",
+    "wingspan": "5.5–6.6 ft",
+    "weight": "4.6–5.5 lb",
+    "status": "Least Concern",
+    "habitat": "Shallow fresh and salt water: marshes, lake edges, slow rivers and park ponds.",
+    "diet": "Mostly fish, plus frogs, crustaceans, small mammals and even other birds.",
+    "summary": "The largest heron in North America, a patient stalker that stands motionless in the shallows before striking with lightning speed.",
+    "facts": [
+      "Specially shaped neck vertebrae let it fold its neck into an S and strike prey in an instant.",
+      "In flight it tucks its neck back into an S-curve, unlike cranes, which fly with necks outstretched.",
+      "Despite standing up to 4.5 feet tall, it weighs only about 5–6 pounds thanks to hollow bones.",
+      "Special \"powder down\" feathers on its chest crumble into a powder it uses to clean fish oil and slime from its plumage."
+    ],
+    "aliases": [
+      "heron",
+      "heronimous"
+    ]
+  },
+  "house-finch": {
+    "common": "House Finch",
+    "scientific": "Haemorhous mexicanus",
+    "family": "Finches (Fringillidae)",
+    "length": "5–5.5 in",
+    "wingspan": "8–10 in",
+    "weight": "0.6–0.9 oz",
+    "status": "Least Concern",
+    "habitat": "Cities, suburbs, parks, farms and edges; often around buildings and feeders.",
+    "diet": "Almost entirely plant material: seeds, buds and fruit.",
+    "summary": "A small, chatty finch; males wear a red-to-orange head and breast, females are streaky brown.",
+    "facts": [
+      "House Finches are native to the West. Eastern birds descend from caged birds released on Long Island around 1940, after pet stores were caught illegally selling them as \"Hollywood Finches\".",
+      "A male's red color comes from pigments in his food, so redder males are better-fed, and females prefer them.",
+      "Males can range from deep red to orange or even yellow, depending on diet.",
+      "Their cheerful, rambling song is one of the most common bird sounds in North American cities."
+    ],
+    "aliases": [
+      "finch"
+    ]
+  },
+  "house-sparrow": {
+    "common": "House Sparrow",
+    "scientific": "Passer domesticus",
+    "family": "Old World Sparrows (Passeridae)",
+    "length": "6–6.5 in",
+    "wingspan": "7.5–10 in",
+    "weight": "0.8–1.1 oz",
+    "status": "Least Concern",
+    "habitat": "Close to people almost everywhere: city streets, farms, parks and shopping centers.",
+    "diet": "Grain and seeds, plus insects for nestlings and plenty of human food.",
+    "summary": "A stocky, sociable sparrow. Males have a gray crown, chestnut nape and black bib; it's not actually related to North America's native sparrows.",
+    "facts": [
+      "House Sparrows were introduced to North America in Brooklyn in 1851 and had spread to the Rocky Mountains by 1900, helped by more releases in San Francisco and Salt Lake City.",
+      "They belong to the Old World sparrow family, not to the native American sparrows like the White-throated or Fox Sparrow.",
+      "In males, a bigger black bib tends to signal higher status in the flock.",
+      "They take frequent dust baths, sometimes leaving small bowl-shaped dips in the dirt."
+    ],
+    "aliases": []
+  },
+  "hermit-thrush": {
+    "common": "Hermit Thrush",
+    "scientific": "Catharus guttatus",
+    "family": "Thrushes (Turdidae)",
+    "length": "5.5–7 in",
+    "wingspan": "10–11.5 in",
+    "weight": "0.8–1.3 oz",
+    "status": "Least Concern",
+    "habitat": "Forest floors and understory; in winter, wooded parks with leaf litter and berries.",
+    "diet": "Insects and other invertebrates from the leaf litter in summer; mostly fruit and berries in winter.",
+    "summary": "A quiet brown thrush with a spotted breast and a warm reddish tail, often seen hopping across the leaf litter.",
+    "facts": [
+      "It has a habit of quickly raising its reddish tail, then slowly lowering it, often while flicking its wings.",
+      "Its flute-like song is considered one of the most beautiful in North America, and each phrase starts on a different pitch.",
+      "It's the state bird of Vermont.",
+      "It's the only spotted brown thrush that commonly spends the winter in the northern United States."
+    ],
+    "aliases": [
+      "thrush"
+    ]
+  },
+  "downy-woodpecker": {
+    "common": "Downy Woodpecker",
+    "scientific": "Dryobates pubescens",
+    "family": "Woodpeckers (Picidae)",
+    "length": "5.5–6.5 in",
+    "wingspan": "10–12 in",
+    "weight": "0.7–1 oz",
+    "status": "Least Concern",
+    "habitat": "Open woodlands, parks, yards and orchards; often on thin branches and weed stems.",
+    "diet": "Mostly insects such as beetle larvae and ants, plus berries, seeds and suet.",
+    "summary": "North America's smallest woodpecker: black and white with a short, stubby bill. Males have a small red patch on the back of the head; females don't.",
+    "facts": [
+      "It's the smallest woodpecker in North America.",
+      "It looks almost identical to the larger Hairy Woodpecker; the quickest tell is the Downy's much shorter bill.",
+      "Small enough to forage on weed stems, it digs gall-fly larvae out of goldenrod galls in winter.",
+      "In winter it often travels with chickadees and titmice in mixed flocks, which helps everyone spot predators."
+    ],
+    "aliases": [
+      "downy"
+    ]
+  },
+  "red-bellied-woodpecker": {
+    "common": "Red-bellied Woodpecker",
+    "scientific": "Melanerpes carolinus",
+    "family": "Woodpeckers (Picidae)",
+    "length": "9–10.5 in",
+    "wingspan": "13–16.5 in",
+    "weight": "2–3.2 oz",
+    "status": "Least Concern",
+    "habitat": "Deciduous woods, wooded parks and suburbs throughout the eastern U.S.",
+    "diet": "Insects, nuts, seeds and fruit; a regular at suet and seed feeders.",
+    "summary": "A zebra-backed woodpecker with a pale face and underside; males have a bright red cap and nape, females a red nape only.",
+    "facts": [
+      "Its namesake red belly is just a faint pinkish wash, rarely visible in the field.",
+      "Its tongue can extend nearly 2 inches past the tip of its bill, and it's barbed and sticky for spearing prey.",
+      "It wedges nuts and seeds into bark crevices to store for later.",
+      "Its range has expanded steadily north over the past century, helped by bird feeders and maturing woodlands."
+    ],
+    "aliases": [
+      "redbellied",
+      "red-bellied"
+    ]
+  },
+  "ruby-crowned-kinglet": {
+    "common": "Ruby-crowned Kinglet",
+    "scientific": "Corthylio calendula",
+    "family": "Kinglets (Regulidae)",
+    "length": "3.5–4.5 in",
+    "wingspan": "6.5–7 in",
+    "weight": "0.2–0.3 oz",
+    "status": "Least Concern",
+    "habitat": "Spruce-fir forests for breeding; in migration and winter, woods, thickets and parks.",
+    "diet": "Tiny insects and spiders, plus some berries in winter.",
+    "summary": "A tiny, hyperactive olive songbird with a bold white eye-ring and a constant nervous wing-flick.",
+    "facts": [
+      "The male's ruby crown is usually hidden, and only flares up when he's excited or agitated.",
+      "It almost never sits still, flicking its wings as it hops through branches.",
+      "A female can lay up to 12 eggs at once, and the clutch can weigh as much as she does.",
+      "Its song is surprisingly loud for a bird that weighs about as much as two pennies."
+    ],
+    "aliases": [
+      "kinglet"
+    ]
+  },
+  "tufted-titmouse": {
+    "common": "Tufted Titmouse",
+    "scientific": "Baeolophus bicolor",
+    "family": "Chickadees and Titmice (Paridae)",
+    "length": "5.5–6.5 in",
+    "wingspan": "8–10 in",
+    "weight": "0.6–0.9 oz",
+    "status": "Least Concern",
+    "habitat": "Deciduous and mixed woods, parks and yards with mature trees.",
+    "diet": "Insects in summer; seeds, nuts and berries in winter, especially at feeders.",
+    "summary": "A soft gray songbird with a pointed crest, large black eyes and rusty flanks: a fixture of eastern feeders.",
+    "facts": [
+      "At feeders it typically takes one seed at a time, flying off to crack it open or hide it for later.",
+      "It lines its nest with hair, sometimes plucked straight from living animals like dogs, raccoons, and even people.",
+      "Its whistled song is often written as \"peter-peter-peter\".",
+      "Its range has moved steadily north over the past several decades."
+    ],
+    "aliases": [
+      "titmouse"
+    ]
+  },
+  "white-throated-sparrow": {
+    "common": "White-throated Sparrow",
+    "scientific": "Zonotrichia albicollis",
+    "family": "New World Sparrows (Passerellidae)",
+    "length": "6.5–7 in",
+    "wingspan": "8–9 in",
+    "weight": "0.8–1.1 oz",
+    "status": "Least Concern",
+    "habitat": "Breeds in northern forests; winters in thickets, woodland edges and city parks.",
+    "diet": "Seeds and fruit in winter, insects in summer; often scratches in leaf litter.",
+    "summary": "A handsome sparrow with a crisp white throat, striped crown and a yellow spot between the eye and bill.",
+    "facts": [
+      "Its whistled song is remembered as \"Oh sweet Canada, Canada, Canada\" (or \"Old Sam Peabody\" in New England).",
+      "It comes in two forms, white-striped and tan-striped, and birds almost always pair with a mate of the opposite form.",
+      "It's one of the most common winter birds in eastern city parks.",
+      "Females of the white-striped form sing too, though tan-striped females rarely do."
+    ],
+    "aliases": [
+      "white-throated"
+    ]
+  },
+  "northern-cardinal": {
+    "common": "Northern Cardinal",
+    "scientific": "Cardinalis cardinalis",
+    "family": "Cardinals and Allies (Cardinalidae)",
+    "length": "8–9 in",
+    "wingspan": "10–12 in",
+    "weight": "1.5–1.7 oz",
+    "status": "Least Concern",
+    "habitat": "Woodland edges, thickets, overgrown fields, parks and backyards.",
+    "diet": "Mostly seeds and fruit, plus insects, which they feed to their nestlings.",
+    "summary": "A crested, brilliant-red songbird with a black face mask and a thick, coral-colored bill built for cracking seeds.",
+    "facts": [
+      "Male cardinals get their red from carotenoid pigments in their food.",
+      "Unlike most North American songbirds, female cardinals sing, often from the nest, possibly to tell the male when to bring food.",
+      "During courtship the male feeds the female seed by seed, beak to beak.",
+      "Cardinals don’t migrate. They’ve pushed steadily north over the past century, helped by bird feeders and suburban shrubs."
+    ],
+    "aliases": [
+      "cardinal"
+    ]
+  },
+  "red-tailed-hawk": {
+    "common": "Red-tailed Hawk",
+    "scientific": "Buteo jamaicensis",
+    "family": "Hawks, Eagles and Kites (Accipitridae)",
+    "length": "18–26 in",
+    "wingspan": "45–52 in",
+    "weight": "1.5–3.5 lb",
+    "status": "Least Concern",
+    "habitat": "Open country with scattered perches: fields, roadsides, woodland edges, and large city parks.",
+    "diet": "Mostly small mammals such as rats, mice, voles, rabbits and squirrels, plus some birds and reptiles.",
+    "summary": "North America's most common hawk: a broad-winged, heavy-bodied soaring hunter. Young birds like this one have brown, finely banded tails and pale eyes; the brick-red tail comes with adulthood.",
+    "facts": [
+      "Its hoarse, screaming keee-eeer is the stock raptor sound in movies, often dubbed over eagles, whose real calls are much weaker.",
+      "Juveniles don't get the namesake rusty-red tail until their second year; before that the tail is brown with dark bands.",
+      "Red-tails often hunt from a high perch, watching patiently, then drop onto prey below.",
+      "New York City has a famous resident population. A red-tail known as Pale Male nested on a Fifth Avenue apartment building for years starting in the 1990s."
+    ],
+    "aliases": [
+      "red-tail",
+      "redtail",
+      "hawk"
+    ]
+  }
+}

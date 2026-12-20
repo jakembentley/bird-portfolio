@@ -1,0 +1,588 @@
+[
+  {
+    "id": "barred-owl-2026-12-19-2",
+    "file": "barred_owl_2026_12_19-2.jpg",
+    "title": "Bramble by the Rustic House",
+    "species": "barred-owl",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Central Park, the Rustic House",
+      "lat": 40.776866,
+      "lng": -73.970924
+    },
+    "date": "2026-12-19T15:59:58",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/40s",
+      "iso": "ISO 200"
+    },
+    "width": 1600,
+    "height": 2400,
+    "sourceMtime": 1797789810115.533
+  },
+  {
+    "id": "barred-owl-2026-12-19",
+    "file": "barred_owl_2026_12_19.jpg",
+    "title": "Barred Owl Among the Last Leaves",
+    "species": "barred-owl",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Central Park, the Rustic House",
+      "lat": 40.776866,
+      "lng": -73.970924
+    },
+    "date": "2026-12-19T15:57:16",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "270mm",
+      "aperture": "f/8",
+      "shutter": "1/40s",
+      "iso": "ISO 250"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797773867989.9124
+  },
+  {
+    "id": "rdj-2026-12-19",
+    "file": "rdj_2026_12_19.jpg",
+    "title": "Downy Woodpecker",
+    "species": "downy-woodpecker",
+    "notes": "A female: no red patch on the back of the head.",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Central Park, The Ramble",
+      "lat": 40.776285,
+      "lng": -73.968968
+    },
+    "date": "2026-12-19T15:20:45",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/125s",
+      "iso": "ISO 2000"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797789129688.8652
+  },
+  {
+    "id": "titmouse-feeder-2026-12-19",
+    "file": "titmouse_feeder_2026_12_19.jpg",
+    "title": "Titmouse at the Feeder",
+    "species": "tufted-titmouse",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Central Park, The Ramble",
+      "lat": 40.776285,
+      "lng": -73.968968
+    },
+    "date": "2026-12-19T15:16:44",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/200s",
+      "iso": "ISO 800"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797773390056.0747
+  },
+  {
+    "id": "titmouse-2026-12-19",
+    "file": "titmouse_2026_12_19.jpg",
+    "title": "",
+    "species": "tufted-titmouse",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Central Park, The Ramble",
+      "lat": 40.776285,
+      "lng": -73.968968
+    },
+    "date": "2026-12-19T15:15:05",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/250s",
+      "iso": "ISO 800"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797773271708.6665
+  },
+  {
+    "id": "fox-sparrow-2026-12-19",
+    "file": "fox_sparrow_2026_12_19.jpg",
+    "title": "",
+    "species": "fox-sparrow",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Central Park, The Ramble",
+      "lat": 40.776285,
+      "lng": -73.968968
+    },
+    "date": "2026-12-19T15:14:08",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/60s",
+      "iso": "ISO 320"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797772982371.6663
+  },
+  {
+    "id": "cardinal-2026-12-19",
+    "file": "cardinal_2026_12_19.jpg",
+    "title": "Northern Cardinal in Late Sun",
+    "species": "northern-cardinal",
+    "notes": "",
+    "featured": true,
+    "hidden": false,
+    "location": {
+      "name": "Central Park, The Ramble",
+      "lat": 40.776285,
+      "lng": -73.968968
+    },
+    "date": "2026-12-19T14:55:55",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/40s",
+      "iso": "ISO 100"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797789518661.9329
+  },
+  {
+    "id": "redbellied-woodpecker-2026-12-19",
+    "file": "redbellied_woodpecker_2026_12_19.jpg",
+    "title": "",
+    "species": "red-bellied-woodpecker",
+    "notes": "",
+    "featured": true,
+    "hidden": false,
+    "location": {
+      "name": "Central Park, The Ramble",
+      "lat": 40.776285,
+      "lng": -73.968968
+    },
+    "date": "2026-12-19T14:40:42",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/125s",
+      "iso": "ISO 320"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797788912331.0364
+  },
+  {
+    "id": "red-tail-2026-12-19",
+    "file": "red_tail_2026_12_19.jpg",
+    "title": "Young Red-tail, Watching",
+    "species": "red-tailed-hawk",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Central Park, The Ramble",
+      "lat": 40.776285,
+      "lng": -73.968968
+    },
+    "date": "2026-12-19T14:36:13",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "300mm",
+      "aperture": "f/8",
+      "shutter": "1/125s",
+      "iso": "ISO 320"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797790127726.278
+  },
+  {
+    "id": "northern-shoveler-2026-12-19",
+    "file": "northern_shoveler_2026_12_19.jpg",
+    "title": "Northern Shoveler",
+    "species": "",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Central Park, Birdie Path",
+      "lat": 40.777218,
+      "lng": -73.974594
+    },
+    "date": "2026-12-19T14:13:55",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/320s",
+      "iso": "ISO 320"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797790414404.2195
+  },
+  {
+    "id": "mystery-bird-2026-12-19",
+    "file": "mystery_bird_2026_12_19.jpg",
+    "title": "Hermit Thrush in the Leaf Litter",
+    "species": "hermit-thrush",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Central Park, Birdie Path",
+      "lat": 40.777218,
+      "lng": -73.974594
+    },
+    "date": "2026-12-19T14:03:39",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/125s",
+      "iso": "ISO 320"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797732729573.4436
+  },
+  {
+    "id": "gull-2026-12-18-2",
+    "file": "gull_2026_12_18-2.jpg",
+    "title": "Ring-billed Gull Overhead II",
+    "species": "ring-billed-gull",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Lake",
+      "lat": 40.655216,
+      "lng": -73.967534
+    },
+    "date": "2026-12-18T15:11:07",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "236mm",
+      "aperture": "f/7.1",
+      "shutter": "1/250s",
+      "iso": "ISO 100"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797655430642.3472
+  },
+  {
+    "id": "gull-2026-12-18",
+    "file": "gull_2026_12_18.jpg",
+    "title": "Ring-billed Gull Overhead",
+    "species": "ring-billed-gull",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": null,
+    "date": "2026-12-18T15:11:07",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "236mm",
+      "aperture": "f/7.1",
+      "shutter": "1/250s",
+      "iso": "ISO 100"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797653256865.199
+  },
+  {
+    "id": "house-finch-2026-12-18-2",
+    "file": "house_finch_2026_12_18-2.jpg",
+    "title": "House Finch in the Reeds II",
+    "species": "house-finch",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": null,
+    "date": "2026-12-18T14:41:41",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/250s",
+      "iso": "ISO 250"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797655650411.579
+  },
+  {
+    "id": "house-finch-2026-12-18",
+    "file": "house_finch_2026_12_18.jpg",
+    "title": "House Finch in the Reeds",
+    "species": "house-finch",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Park, Hammerhead Peninsula",
+      "lat": 40.653369,
+      "lng": -73.969529
+    },
+    "date": "2026-12-18T14:41:41",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/250s",
+      "iso": "ISO 250"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797651187798.2522
+  },
+  {
+    "id": "reflected-heron-2026-12-18",
+    "file": "reflected_heron_2026_12_18.jpg",
+    "title": "Heron, Reflected",
+    "species": "great-blue-heron",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Park, Binnen Falls",
+      "lat": 40.661959,
+      "lng": -73.966247
+    },
+    "date": "2026-12-18T08:13:46",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "300mm",
+      "aperture": "f/8",
+      "shutter": "1/80s",
+      "iso": "ISO 250"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797607028318.2737
+  },
+  {
+    "id": "female-mallard-2026-12-18",
+    "file": "female_mallard_2026_12_18.jpg",
+    "title": "Mallard Hen",
+    "species": "mallard",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Park, Boathouse",
+      "lat": 40.661194,
+      "lng": -73.965657
+    },
+    "date": "2026-12-18T08:10:43",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "300mm",
+      "aperture": "f/8",
+      "shutter": "1/250s",
+      "iso": "ISO 640"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797606525534.8403
+  },
+  {
+    "id": "boathouse-bridge-2026-12-18",
+    "file": "boathouse_bridge_2026_12_18.jpg",
+    "title": "The Bridge at First Light",
+    "species": "",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": null,
+    "date": "2026-12-18T08:07:38",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "100mm",
+      "aperture": "f/8",
+      "shutter": "1/100s",
+      "iso": "ISO 800"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797606040573.932
+  },
+  {
+    "id": "white-throated-sparrow-2026-12-18",
+    "file": "white_throated_sparrow_2026_12_18.jpg",
+    "title": "",
+    "species": "white-throated-sparrow",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Park",
+      "lat": 40.657867,
+      "lng": -73.964885
+    },
+    "date": "2026-12-18T08:01:33",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/400s",
+      "iso": "ISO 800"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797605753797.8518
+  },
+  {
+    "id": "blue-jay-2026-12-18",
+    "file": "blue_jay_2026_12_18.jpg",
+    "title": "",
+    "species": "blue-jay",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Park",
+      "lat": 40.657867,
+      "lng": -73.964885
+    },
+    "date": "2026-12-18T07:48:55",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/200s",
+      "iso": "ISO 500"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797604979875.9138
+  },
+  {
+    "id": "img-7114",
+    "file": "IMG_7114.jpg",
+    "title": "House Sparrow, Winter Branch",
+    "species": "house-sparrow",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Park",
+      "lat": 40.657867,
+      "lng": -73.964885
+    },
+    "date": "2026-12-17T07:40:07",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "16-300mm F3.5-6.7 DC OS | Contemporary 025",
+      "focalLength": "300mm",
+      "aperture": "f/7.1",
+      "shutter": "1/160s",
+      "iso": "ISO 800"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797523390628.3987
+  },
+  {
+    "id": "heronimous-blue",
+    "file": "heronimous blue.jpg",
+    "title": "Heronimous Blue",
+    "species": "great-blue-heron",
+    "notes": "",
+    "featured": true,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Lake",
+      "lat": 40.655216,
+      "lng": -73.967534
+    },
+    "date": "2026-12-17T07:33:02",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "16-300mm F3.5-6.7 DC OS | Contemporary 025",
+      "focalLength": "300mm",
+      "aperture": "f/7.1",
+      "shutter": "1/250s",
+      "iso": "ISO 1250"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797526393995.3547
+  },
+  {
+    "id": "ruby-kinglet",
+    "file": "ruby_kinglet.jpg",
+    "title": "",
+    "species": "ruby-crowned-kinglet",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Park, Boathouse",
+      "lat": 40.661194,
+      "lng": -73.965657
+    },
+    "date": "2026-12-16T08:30:08",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "16-300mm F3.5-6.7 DC OS | Contemporary 025",
+      "focalLength": "300mm",
+      "aperture": "f/7.1",
+      "shutter": "1/250s",
+      "iso": "ISO 1250"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797526613710.5505
+  }
+]
