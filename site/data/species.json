@@ -335,14 +335,116 @@
     "common": "Northern shoveler",
     "scientific": "Spatula clypeata",
     "family": "Anatidae",
-    "length": "",
-    "wingspan": "",
-    "weight": "",
+    "length": "17.3–20.5 in",
+    "wingspan": "27.6–33.1 in",
+    "weight": "1.1–1.8 lb",
     "status": "Least Concern",
-    "habitat": "",
+    "habitat": "This is a bird of open wetlands, such as wet grasslands or marshes with some emergent vegetation. It breeds in large areas of Eurasia, western North America, and the Great Lakes region of the United States.",
     "diet": "",
     "summary": "The northern shoveler, often known simply as the shoveler where other related species do not occur, is a common and widespread duck. It breeds in northern areas of Europe and throughout the Palearctic and across most of North America, and winters in southern Europe, the Indian subcontinent, Southeast Asia, Central America, the Caribbean, and northern South America. It is a rare vagrant to Australia.",
     "facts": [],
+    "aliases": [],
+    "sources": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Northern_shoveler"
+    }
+  },
+  "northern-mockingbird": {
+    "common": "Northern mockingbird",
+    "scientific": "Mimus polyglottos",
+    "family": "Mimidae",
+    "length": "8.1–11.0 in",
+    "wingspan": "12–15 in",
+    "weight": "1.4–2.0 oz",
+    "status": "Least Concern",
+    "habitat": "The mockingbird's breeding range is from the Maritime provinces of southern Canada, westwards to southern Oregon, and south through practically the entire continental United States south of the northern Plains states and Pacific Northwest, the Greater Antilles, and the majority of Mexico to eastern Oaxaca and Veracruz.",
+    "diet": "The northern mockingbird is an omnivore. The birds' diet consists of arthropods (such as spiders, grasshoppers, wasps, bees, ants, beetles, butterflies, and caterpillars), earthworms, berries, fruits, seeds, and occasionally flowers, small crustaceans, and lizards (Anolis spp.).",
+    "summary": "The northern mockingbird is a mockingbird commonly found in North America, of the family Mimidae. The species is also found in some parts of the Caribbean, as well as on the Hawaiian Islands. It is typically a permanent resident across much of its range, but northern mockingbirds may move farther south during inclement weather or prior to the onset of winter.",
+    "facts": [],
+    "aliases": [],
+    "sources": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Northern_mockingbird"
+    }
+  },
+  "herring-gull": {
+    "common": "Herring gull",
+    "scientific": "",
+    "family": "",
+    "length": "",
+    "wingspan": "",
+    "weight": "",
+    "status": "",
+    "habitat": "",
+    "diet": "",
+    "summary": "Herring gull is a common name for several birds in the genus Larus, all formerly treated as a single species.",
+    "facts": [],
     "aliases": []
+  },
+  "american-coot": {
+    "common": "American coot",
+    "scientific": "Fulica americana",
+    "family": "Rallidae",
+    "length": "13–17 in",
+    "wingspan": "23–28 in",
+    "weight": "0.941–1.385 lb",
+    "status": "Least Concern",
+    "habitat": "American coots are found near water reed-ringed lakes and ponds, open marshes, and sluggish rivers. They prefer freshwater environments but may temporarily live in saltwater environments during the winter months.",
+    "diet": "The American coot can dive for food but can also forage and scavenge on land. Their principal source of food is aquatic vegetation, especially algae. Yet they are omnivorous, also eating arthropods, fish, and other aquatic animals.",
+    "summary": "The American coot, also known as a mud hen or pouldeau, is a bird of the family Rallidae. Though commonly mistaken for ducks, American coots are only distantly related to ducks, belonging to a separate order. Unlike the webbed feet of ducks, coots have broad, lobed scales on their lower legs and toes that fold back with each step to facilitate walking on dry land.",
+    "facts": [],
+    "aliases": [],
+    "sources": {
+      "wikipedia": "https://en.wikipedia.org/wiki/American_coot"
+    }
+  },
+  "american-kestrel": {
+    "common": "American Kestrel",
+    "scientific": "Falco sparverius",
+    "family": "Falconidae",
+    "length": "8.7–12.2 in",
+    "wingspan": "20–24 in",
+    "weight": "2.8–5.0 oz",
+    "status": "Least Concern",
+    "habitat": "",
+    "diet": "American kestrels feed largely on small animals such as grasshoppers, crickets, butterflies, moths, dragonflies, beetles, lizards, mice, voles, shrews, frogs, and small birds. The kestrel has also been reported to have killed scorpions, snakes, bats, and squirrels.",
+    "summary": "The American kestrel is the smallest and most common falcon in the Americas. Though it has been called the American \"sparrow hawk\", this now obsolete vernacular name is a misnomer; the American kestrel is a true falcon, while neither the Eurasian sparrowhawk nor the other species called sparrowhawks are in the family Falconidae, hence only very distantly related to the American kestrel. It has a roughly two-to-one range in size over subspecies and sex, varying in size from about the weight of a blue jay to a mourning dove.",
+    "facts": [],
+    "aliases": [],
+    "sources": {
+      "wikipedia": "https://en.wikipedia.org/wiki/American_kestrel"
+    }
+  },
+  "american-goldfinch": {
+    "common": "American Goldfinch",
+    "scientific": "Spinus tristis",
+    "family": "Fringillidae",
+    "length": "4.3–5.5 in",
+    "wingspan": "7.5–8.7 in",
+    "weight": "0.39–0.71 oz",
+    "status": "Least Concern",
+    "habitat": "The American goldfinch prefers open country where weeds thrive, such as fields, meadows, flood plains, as well as roadsides, orchards, and gardens. It may also be found in open deciduous and riparian woodlands and areas of secondary growth. This habitat preference continues during the spring and autumn migrations.",
+    "diet": "The American goldfinch is a diurnal feeder. According to the Cornell Lab of Ornithology, the species is one of the strictest vegetarians in the bird world. It is mainly granivorous, but will occasionally eat insects, which are also fed to its young to provide protein.",
+    "summary": "The American goldfinch is a small North American bird in the finch family. It is migratory, ranging from mid-Alberta to North Carolina during the breeding season, and from just south of the Canada–United States border to Mexico during the winter.",
+    "facts": [],
+    "aliases": [],
+    "sources": {
+      "wikipedia": "https://en.wikipedia.org/wiki/American_goldfinch"
+    }
+  },
+  "song-sparrow": {
+    "common": "Song Sparrow",
+    "scientific": "Melospiza melodia",
+    "family": "Passerellidae",
+    "length": "4.3–7.1 in",
+    "wingspan": "7.1–10.0 in",
+    "weight": "0.42–1.87 oz",
+    "status": "Least Concern",
+    "habitat": "Though a habitat generalist, the song sparrow favors brushland and marshes, including salt marshes across most of Canada and the United States. They also thrive in human dominated areas such as in suburbs, agricultural fields, and along roadsides.",
+    "diet": "",
+    "summary": "The song sparrow is a medium-sized New World sparrow. Among the native sparrows in North America, it is easily one of the most abundant, variable, and adaptable species.",
+    "facts": [],
+    "aliases": [],
+    "sources": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Song_sparrow"
+    }
   }
 }

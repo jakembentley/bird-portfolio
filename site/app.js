@@ -217,6 +217,15 @@ function showOnMap(p) {
 }
 
 // ---------- field guide ----------
+// Credit for data pulled in by the admin backfill (Wikipedia text is CC BY-SA; sizes come from Cornell).
+function credits(src) {
+  const links = [];
+  if (src?.cornell?.startsWith('https://')) links.push(['Size: Cornell Lab, All About Birds', src.cornell]);
+  if (src?.wikipedia?.startsWith('https://')) links.push(['Text: Wikipedia (CC BY-SA)', src.wikipedia]);
+  if (!links.length) return null;
+  return h('p', { class: 'sci', style: 'font-size:.75rem;margin:6px 0 0' }, ...links.flatMap(([t, u], i) => [i ? ' · ' : '', h('a', { href: u, target: '_blank', rel: 'noopener', text: t })]));
+}
+
 function renderGuide() {
   const bySpecies = new Map();
   for (const p of state.photos) {
@@ -262,6 +271,7 @@ function renderGuide() {
                 ),
               )
             : null,
+          credits(s.sources),
           h(
             'div',
             { class: 'card-foot' },

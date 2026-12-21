@@ -1,5 +1,239 @@
 [
   {
+    "id": "northern-mockingbird-2026-12-21",
+    "file": "northern_mockingbird_2026_12_21.jpg",
+    "title": "",
+    "species": "northern-mockingbird",
+    "notes": "A mockingbird straight munching on some berries.",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Park",
+      "lat": 40.657867,
+      "lng": -73.964885
+    },
+    "date": "2026-12-21T10:44:24",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "214mm",
+      "aperture": "f/7.1",
+      "shutter": "1/200s",
+      "iso": "ISO 125"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797872868213.891
+  },
+  {
+    "id": "northern-mockingbird-eating-2026-12-21",
+    "file": "northern_mockingbird_eating_2026_12_21.jpg",
+    "title": "",
+    "species": "northern-mockingbird",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Park",
+      "lat": 40.657867,
+      "lng": -73.964885
+    },
+    "date": "2026-12-21T10:44:24",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "214mm",
+      "aperture": "f/7.1",
+      "shutter": "1/200s",
+      "iso": "ISO 125"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797872921721.837
+  },
+  {
+    "id": "gull-2026-12-21",
+    "file": "gull_2026_12_21.jpg",
+    "title": "",
+    "species": "herring-gull",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Lake",
+      "lat": 40.655216,
+      "lng": -73.967534
+    },
+    "date": "2026-12-21T10:28:00",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/125s",
+      "iso": "ISO 250"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797873302573.6836
+  },
+  {
+    "id": "coot-2026-12-21",
+    "file": "coot_2026_12_21.jpg",
+    "title": "",
+    "species": "american-coot",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Lake",
+      "lat": 40.655216,
+      "lng": -73.967534
+    },
+    "date": "2026-12-21T10:24:23",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/160s",
+      "iso": "ISO 100"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797873626714.9937
+  },
+  {
+    "id": "kestral-2026-12-21-2",
+    "file": "kestral_2026_12_21-2.jpg",
+    "title": "American Kestral",
+    "species": "american-kestrel",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Lake",
+      "lat": 40.655216,
+      "lng": -73.967534
+    },
+    "date": "2026-12-21T09:58:46",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/125s",
+      "iso": "ISO 100"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797875453244.4763
+  },
+  {
+    "id": "wt-sparrow-2026-12-21",
+    "file": "wt_sparrow_2026_12_21.jpg",
+    "title": "",
+    "species": "white-throated-sparrow",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Lake",
+      "lat": 40.655216,
+      "lng": -73.967534
+    },
+    "date": "2026-12-21T09:51:14",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/250s",
+      "iso": "ISO 2000"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797874407097.2178
+  },
+  {
+    "id": "fox-sparrow-2026-12-21",
+    "file": "fox_sparrow_2026_12_21.jpg",
+    "title": "Song in the Tarp",
+    "species": "song-sparrow",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Lake",
+      "lat": 40.655216,
+      "lng": -73.967534
+    },
+    "date": "2026-12-21T09:32:36",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/200s",
+      "iso": "ISO 1000"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797889793468.1765
+  },
+  {
+    "id": "blue-jay-2026-12-21",
+    "file": "blue_jay_2026_12_21.jpg",
+    "title": "Mostly an Acorn",
+    "species": "blue-jay",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Lake",
+      "lat": 40.655216,
+      "lng": -73.967534
+    },
+    "date": "2026-12-21T09:27:14",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/200s",
+      "iso": "ISO 800"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797875281202.8586
+  },
+  {
+    "id": "goldfinch-2026-12-21",
+    "file": "goldfinch_2026_12_21.jpg",
+    "title": "Winter Goldfinch",
+    "species": "american-goldfinch",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Lake",
+      "lat": 40.655216,
+      "lng": -73.967534
+    },
+    "date": "2026-12-21T09:22:52",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/200s",
+      "iso": "ISO 640"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797874936332.9434
+  },
+  {
     "id": "barred-owl-2026-12-19-2",
     "file": "barred_owl_2026_12_19-2.jpg",
     "title": "Bramble by the Rustic House",
