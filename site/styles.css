@@ -186,8 +186,9 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; letter-spacing: -0.01e
 .lb-panel .row { display: flex; gap: 14px; flex-wrap: wrap; }
 
 @media (max-width: 900px) {
-  .lightbox { grid-template-columns: 1fr; grid-template-rows: auto 1fr; overflow-y: auto; }
-  .lb-stage { padding: 56px 8px 8px; }
+  /* Rows take their content's height, so the panel (and its map) starts below the photo. */
+  .lightbox { grid-template-columns: minmax(0, 1fr); grid-template-rows: max-content max-content; align-content: start; overflow-y: auto; }
+  .lb-stage { padding: 56px 8px 64px; } /* bottom space holds the prev/next arrows, clear of the photo */
   .lb-stage img { max-height: 62vh; }
   .lb-panel { border-left: 0; padding-top: 20px; overflow: visible; }
   .lb-nav { top: auto; bottom: 14px; transform: none; }
@@ -203,7 +204,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; letter-spacing: -0.01e
 .dark-tiles { filter: invert(1) hue-rotate(180deg) brightness(.82) contrast(.92) saturate(.45); }
 
 /* mini map in the photo detail panel */
-#lb-map { height: 190px; border-radius: 8px; border: 1px solid var(--line-strong); overflow: hidden; flex: none; }
+#lb-map { height: 190px; border-radius: 8px; border: 1px solid var(--line-strong); overflow: hidden; flex: none; isolation: isolate; /* keeps Leaflet's high z-indexes inside the box */ }
 
 /* contact form */
 .cform { display: grid; gap: 12px; margin-top: 28px; padding: 22px; background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--radius); }
@@ -217,3 +218,9 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; letter-spacing: -0.01e
 .cbtn:disabled { opacity: .6; cursor: progress; }
 .cstatus { margin: 0; font-size: 14px; min-height: 1.4em; color: var(--muted); }
 .cstatus.ok { color: #9cc79c; } .cstatus.err { color: #e0907a; }
+
+/* new-photo alerts */
+.alerts { margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--line-strong); max-width: 560px; }
+.alerts h3 { margin: 0 0 6px; }
+.alert-form { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.alert-form input { flex: 1 1 220px; padding: 10px 12px; font: inherit; border: 1px solid var(--line-strong); border-radius: 8px; background: transparent; color: inherit; }

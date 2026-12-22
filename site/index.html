@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/atom+xml" title="bluejakes: new photos" href="feed.xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -70,6 +71,14 @@
       <p id="about-text"></p>
       <p class="muted" id="gear"></p>
       <p id="contact"></p>
+      <div class="alerts" id="alerts">
+        <h3>Get new photos in your inbox or feed reader</h3>
+        <p class="muted">New photos are added from time to time. <a href="feed.xml">Subscribe with RSS</a> in any feed reader<span id="alerts-email-note"></span>.</p>
+        <form class="alert-form" id="alert-form" method="post" hidden>
+          <input type="email" name="email" required maxlength="200" placeholder="you@example.com" aria-label="Email address" autocomplete="email">
+          <button class="cbtn" type="submit">Email me new photos</button>
+        </form>
+      </div>
       <form class="cform" id="contact-form" hidden novalidate>
         <h3>Get in touch</h3>
         <label>Name <input name="name" required maxlength="100" autocomplete="name"></label>

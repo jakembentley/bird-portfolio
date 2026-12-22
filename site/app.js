@@ -59,6 +59,7 @@ function renderSite() {
   }
 
   wireContactForm(s.contactForm);
+  wireAlerts(s.subscribeUrl);
 
   const speciesCount = new Set(state.photos.map((p) => p.species).filter(Boolean)).size;
   const places = new Set(state.photos.filter(hasLoc).map(locKey)).size;
@@ -86,6 +87,18 @@ function renderSite() {
     cap.textContent = [titleOf(pick), locName(pick)].filter(Boolean).join(' · ');
     cap.onclick = () => openLightbox(pick.id, state.photos);
   }
+}
+
+// ---------- new-photo alerts ----------
+// RSS always works. If an email sign-up URL (Buttondown) is set in the admin, show the email form too.
+function wireAlerts(url) {
+  const form = $('#alert-form');
+  if (!/^https:\/\/buttondown\.(com|email)\/api\/emails\/embed-subscribe\/[A-Za-z0-9_-]+$/.test(url || '')) return;
+  form.hidden = false;
+  $('#alerts-email-note').textContent = ', or get an email when new photos are added';
+  form.action = url;
+  form.target = 'popupwindow';
+  form.addEventListener('submit', () => window.open('', 'popupwindow', 'scrollbars=yes,width=640,height=560'));
 }
 
 // ---------- contact form ----------

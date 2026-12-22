@@ -446,5 +446,47 @@
     "sources": {
       "wikipedia": "https://en.wikipedia.org/wiki/Song_sparrow"
     }
+  },
+  "dark-eyed-junco": {
+    "common": "Dark-eyed Junco",
+    "scientific": "Junco hyemalis",
+    "family": "Passerellidae",
+    "length": "",
+    "wingspan": "",
+    "weight": "",
+    "status": "Least Concern",
+    "habitat": "",
+    "diet": "",
+    "summary": "The dark-eyed junco is a species of junco, a group of small, grayish New World sparrows. The species is common across much of temperate North America and in summer it ranges far into the Arctic. It is a variable species, much like the related fox sparrow, and its systematics are still not completely resolved.",
+    "facts": [],
+    "aliases": []
+  },
+  "wood-duck": {
+    "common": "Wood Duck",
+    "scientific": "Aix sponsa",
+    "family": "Anatidae",
+    "length": "",
+    "wingspan": "",
+    "weight": "",
+    "status": "Least Concern",
+    "habitat": "",
+    "diet": "",
+    "summary": "The wood duck or Carolina duck is a partially migratory species of perching duck found in North America. The male is one of the most colorful North American waterfowls.",
+    "facts": [],
+    "aliases": []
+  },
+  "european-starling": {
+    "common": "European Starling",
+    "scientific": "",
+    "family": "",
+    "length": "",
+    "wingspan": "",
+    "weight": "",
+    "status": "",
+    "habitat": "",
+    "diet": "",
+    "summary": "",
+    "facts": [],
+    "aliases": []
   }
 }

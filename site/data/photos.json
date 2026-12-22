@@ -1,5 +1,221 @@
 [
   {
+    "id": "di-junko-2026-12-21",
+    "file": "di_junko_2026_12_21.jpg",
+    "title": "",
+    "species": "dark-eyed-junco",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Park",
+      "lat": 40.657867,
+      "lng": -73.964885
+    },
+    "date": "2026-12-22T09:13:50",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/320s",
+      "iso": "ISO 1000"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797956570643.5198,
+    "addedAt": "2026-12-22T21:17:42.332Z"
+  },
+  {
+    "id": "rdj-2026-12-22",
+    "file": "rdj_2026_12_22.jpg",
+    "title": "Downy in the Sun",
+    "species": "downy-woodpecker",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Park",
+      "lat": 40.657867,
+      "lng": -73.964885
+    },
+    "date": "2026-12-22T09:12:22",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "Canon RF 100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/320s",
+      "iso": "ISO 1000"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797956781792.784,
+    "addedAt": "2026-12-22T21:17:44.420Z"
+  },
+  {
+    "id": "wood-duck-2026-12-22",
+    "file": "wood_duck_2026_12_22.jpg",
+    "title": "Wood Duck",
+    "species": "wood-duck",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Park",
+      "lat": 40.657867,
+      "lng": -73.964885
+    },
+    "date": "2026-12-22T09:10:01",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "Canon RF 100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/320s",
+      "iso": "ISO 640"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797957128375.6409,
+    "addedAt": "2026-12-22T21:17:47.476Z"
+  },
+  {
+    "id": "starling-2026-12-22",
+    "file": "starling_2026_12_22.jpg",
+    "title": "Eurovision",
+    "species": "european-starling",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Park",
+      "lat": 40.657867,
+      "lng": -73.964885
+    },
+    "date": "2026-12-22T09:01:02",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "Canon RF 100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/800s",
+      "iso": "ISO 1600"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797957537458.2676,
+    "addedAt": "2026-12-22T21:17:46.337Z"
+  },
+  {
+    "id": "bj-2026-12-22",
+    "file": "bj_2026_12_22.jpg",
+    "title": "Royal Blue Jay",
+    "species": "blue-jay",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Lake",
+      "lat": 40.655216,
+      "lng": -73.967534
+    },
+    "date": "2026-12-22T08:37:46",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "Canon RF 100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/250s",
+      "iso": "ISO 1250"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797957746110.7441,
+    "addedAt": "2026-12-22T21:17:40.343Z"
+  },
+  {
+    "id": "song-sparrow-2026-12-22",
+    "file": "song_sparrow_2026_12_22.jpg",
+    "title": "Song Sparrow",
+    "species": "song-sparrow",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Lake",
+      "lat": 40.655216,
+      "lng": -73.967534
+    },
+    "date": "2026-12-22T08:13:01",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "248mm",
+      "aperture": "f/7.1",
+      "shutter": "1/500s",
+      "iso": "ISO 1000"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797957913706.9646,
+    "addedAt": "2026-12-22T21:17:45.288Z"
+  },
+  {
+    "id": "heron-headshot-2026-12-22",
+    "file": "heron_headshot_2026_12_22.jpg",
+    "title": "Heron Headshot",
+    "species": "great-blue-heron",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Lake",
+      "lat": 40.655216,
+      "lng": -73.967534
+    },
+    "date": "2026-12-22T07:53:26",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/250s",
+      "iso": "ISO 1250"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797958234570.7917,
+    "addedAt": "2026-12-22T21:17:43.317Z"
+  },
+  {
+    "id": "bluej-2026-12-22",
+    "file": "bluej_2026_12_22.jpg",
+    "title": "Blue Jay",
+    "species": "blue-jay",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Lake",
+      "lat": 40.655216,
+      "lng": -73.967534
+    },
+    "date": "2026-12-22T07:34:45",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "Canon RF 100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/200s",
+      "iso": "ISO 1600"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797958377770.2546,
+    "addedAt": "2026-12-22T21:17:41.270Z"
+  },
+  {
     "id": "northern-mockingbird-2026-12-21",
     "file": "northern_mockingbird_2026_12_21.jpg",
     "title": "",
