@@ -74,10 +74,12 @@
       <div class="alerts" id="alerts">
         <h3>Get new photos in your inbox or feed reader</h3>
         <p class="muted">New photos are added from time to time. <a href="feed.xml">Subscribe with RSS</a> in any feed reader<span id="alerts-email-note"></span>.</p>
-        <form class="alert-form" id="alert-form" method="post" hidden>
+        <form class="alert-form" id="alert-form" hidden>
+          <input class="hp" name="hp_field" tabindex="-1" autocomplete="off" aria-hidden="true">
           <input type="email" name="email" required maxlength="200" placeholder="you@example.com" aria-label="Email address" autocomplete="email">
           <button class="cbtn" type="submit">Email me new photos</button>
         </form>
+        <p class="cstatus" id="alert-status" role="status"></p>
       </div>
       <form class="cform" id="contact-form" hidden novalidate>
         <h3>Get in touch</h3>

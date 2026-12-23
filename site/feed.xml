@@ -4,8 +4,29 @@
   <title>bluejakes: new photos</title>
   <link href="https://bluejakes.com/"/>
   <link rel="self" href="https://bluejakes.com/feed.xml"/>
-  <updated>2026-12-22T21:17:47.476Z</updated>
+  <updated>2026-12-23T00:17:48.397Z</updated>
   <author><name>Jake Bentley</name></author>
+  <entry>
+    <id>https://bluejakes.com/#photo/wood-hen-2026-12-22</id>
+    <title>Wood Hen</title>
+    <link href="https://bluejakes.com/#photo/wood-hen-2026-12-22"/>
+    <updated>2026-12-23T00:17:48.397Z</updated>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://bluejakes.com/thumbs/wood-hen-2026-12-22.jpg&quot; alt=&quot;Wood Hen&quot;&gt;&lt;/p&gt;&lt;p&gt;Prospect Park&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://bluejakes.com/#photo/wood-duck-2026-12-22-2</id>
+    <title>Wood Duck</title>
+    <link href="https://bluejakes.com/#photo/wood-duck-2026-12-22-2"/>
+    <updated>2026-12-23T00:17:47.444Z</updated>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://bluejakes.com/thumbs/wood-duck-2026-12-22-2.jpg&quot; alt=&quot;Wood Duck&quot;&gt;&lt;/p&gt;&lt;p&gt;Prospect Park&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://bluejakes.com/#photo/sinister-shoveler-2026-12-22</id>
+    <title>Sinister Shoveler</title>
+    <link href="https://bluejakes.com/#photo/sinister-shoveler-2026-12-22"/>
+    <updated>2026-12-23T00:17:46.642Z</updated>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://bluejakes.com/thumbs/sinister-shoveler-2026-12-22.jpg&quot; alt=&quot;Sinister Shoveler&quot;&gt;&lt;/p&gt;&lt;p&gt;Prospect Park&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://bluejakes.com/#photo/wood-duck-2026-12-22</id>
     <title>Wood Duck</title>
@@ -194,26 +215,5 @@
     <link href="https://bluejakes.com/#photo/northern-shoveler-2026-12-19"/>
     <updated>2026-12-19T14:13:55.000Z</updated>
     <content type="html">&lt;p&gt;&lt;img src=&quot;https://bluejakes.com/thumbs/northern-shoveler-2026-12-19.jpg&quot; alt=&quot;Northern Shoveler&quot;&gt;&lt;/p&gt;&lt;p&gt;Central Park, Birdie Path&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://bluejakes.com/#photo/mystery-bird-2026-12-19</id>
-    <title>Hermit Thrush in the Leaf Litter</title>
-    <link href="https://bluejakes.com/#photo/mystery-bird-2026-12-19"/>
-    <updated>2026-12-19T14:03:39.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://bluejakes.com/thumbs/mystery-bird-2026-12-19.jpg&quot; alt=&quot;Hermit Thrush in the Leaf Litter&quot;&gt;&lt;/p&gt;&lt;p&gt;Central Park, Birdie Path&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://bluejakes.com/#photo/gull-2026-12-18-2</id>
-    <title>Ring-billed Gull Overhead II</title>
-    <link href="https://bluejakes.com/#photo/gull-2026-12-18-2"/>
-    <updated>2026-12-18T15:11:07.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://bluejakes.com/thumbs/gull-2026-12-18-2.jpg&quot; alt=&quot;Ring-billed Gull Overhead II&quot;&gt;&lt;/p&gt;&lt;p&gt;Prospect Lake&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://bluejakes.com/#photo/house-finch-2026-12-18</id>
-    <title>House Finch in the Reeds</title>
-    <link href="https://bluejakes.com/#photo/house-finch-2026-12-18"/>
-    <updated>2026-12-18T14:41:41.000Z</updated>
-    <content type="html">&lt;p&gt;&lt;img src=&quot;https://bluejakes.com/thumbs/house-finch-2026-12-18.jpg&quot; alt=&quot;House Finch in the Reeds&quot;&gt;&lt;/p&gt;&lt;p&gt;Prospect Park, Hammerhead Peninsula&lt;/p&gt;</content>
   </entry>
 </feed>

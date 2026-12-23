@@ -59,7 +59,7 @@ function renderSite() {
   }
 
   wireContactForm(s.contactForm);
-  wireAlerts(s.subscribeUrl);
+  wireAlerts(s.alertsUrl);
 
   const speciesCount = new Set(state.photos.map((p) => p.species).filter(Boolean)).size;
   const places = new Set(state.photos.filter(hasLoc).map(locKey)).size;
@@ -90,15 +90,34 @@ function renderSite() {
 }
 
 // ---------- new-photo alerts ----------
-// RSS always works. If an email sign-up URL (Buttondown) is set in the admin, show the email form too.
-function wireAlerts(url) {
+// RSS always works. If the alerts script URL is set in the admin, show the email form too.
+function wireAlerts(endpoint) {
   const form = $('#alert-form');
-  if (!/^https:\/\/buttondown\.(com|email)\/api\/emails\/embed-subscribe\/[A-Za-z0-9_-]+$/.test(url || '')) return;
+  if (!/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(endpoint || '')) return;
   form.hidden = false;
   $('#alerts-email-note').textContent = ', or get an email when new photos are added';
-  form.action = url;
-  form.target = 'popupwindow';
-  form.addEventListener('submit', () => window.open('', 'popupwindow', 'scrollbars=yes,width=640,height=560'));
+  const status = $('#alert-status');
+  const btn = form.querySelector('button');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    status.className = 'cstatus';
+    btn.disabled = true;
+    status.textContent = 'Signing you up…';
+    try {
+      const body = new URLSearchParams(new FormData(form));
+      body.set('action', 'subscribe');
+      const res = await fetch(endpoint, { method: 'POST', body });
+      const out = await res.json();
+      if (!out.ok) { status.textContent = out.error; return; }
+      form.reset();
+      status.textContent = 'Almost done: if you are not already subscribed, check your email (and spam folder) for a confirmation link.';
+      status.classList.add('ok');
+    } catch {
+      status.textContent = 'Sorry, that did not go through. Please try again in a moment.';
+    } finally {
+      btn.disabled = false;
+    }
+  });
 }
 
 // ---------- contact form ----------

@@ -223,4 +223,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; letter-spacing: -0.01e
 .alerts { margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--line-strong); max-width: 560px; }
 .alerts h3 { margin: 0 0 6px; }
 .alert-form { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.alert-form[hidden] { display: none; }
+.alert-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .alert-form input { flex: 1 1 220px; padding: 10px 12px; font: inherit; border: 1px solid var(--line-strong); border-radius: 8px; background: transparent; color: inherit; }

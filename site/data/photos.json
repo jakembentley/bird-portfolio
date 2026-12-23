@@ -1,5 +1,86 @@
 [
   {
+    "id": "wood-duck-2026-12-22-2",
+    "file": "wood_duck_2026_12_22-2.jpg",
+    "title": "Wood Duck",
+    "species": "wood-duck",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Park",
+      "lat": 40.657867,
+      "lng": -73.964885
+    },
+    "date": "2026-12-22T15:10:18",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/250s",
+      "iso": "ISO 1250"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797982074255.2974,
+    "addedAt": "2026-12-23T00:17:47.444Z"
+  },
+  {
+    "id": "wood-hen-2026-12-22",
+    "file": "wood_hen_2026_12_22.jpg",
+    "title": "Wood Hen",
+    "species": "wood-duck",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Park",
+      "lat": 40.657867,
+      "lng": -73.964885
+    },
+    "date": "2026-12-22T15:04:29",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "400mm",
+      "aperture": "f/8",
+      "shutter": "1/250s",
+      "iso": "ISO 800"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797984965463.6836,
+    "addedAt": "2026-12-23T00:17:48.397Z"
+  },
+  {
+    "id": "sinister-shoveler-2026-12-22",
+    "file": "sinister_shoveler_2026_12_22.jpg",
+    "title": "Sinister Shoveler",
+    "species": "northern-shoveler",
+    "notes": "",
+    "featured": false,
+    "hidden": false,
+    "location": {
+      "name": "Prospect Park",
+      "lat": 40.657867,
+      "lng": -73.964885
+    },
+    "date": "2026-12-22T14:44:28",
+    "camera": {
+      "body": "Canon EOS R10",
+      "lens": "RF100-400mm F5.6-8 IS USM",
+      "focalLength": "281mm",
+      "aperture": "f/8",
+      "shutter": "1/320s",
+      "iso": "ISO 640"
+    },
+    "width": 2400,
+    "height": 1600,
+    "sourceMtime": 1797983315501.3513,
+    "addedAt": "2026-12-23T00:17:46.642Z"
+  },
+  {
     "id": "di-junko-2026-12-21",
     "file": "di_junko_2026_12_21.jpg",
     "title": "",
