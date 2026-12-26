@@ -17,7 +17,7 @@ function h(tag, attrs = {}, ...children) {
   return el;
 }
 
-const state = { photos: [], species: {}, site: {}, filter: 'all', visible: [], lbIndex: 0 };
+const state = { photos: [], species: {}, site: {}, filters: { species: 'all', location: 'all', date: 'all' }, sort: 'newest', visible: [], lbIndex: 0 };
 
 const fmtDate = (iso, opts = { month: 'long', day: 'numeric', year: 'numeric' }) =>
   iso ? new Date(iso).toLocaleDateString(undefined, opts) : '';
@@ -149,26 +149,116 @@ function wireContactForm(endpoint) {
 }
 
 // ---------- gallery ----------
-function renderFilters() {
-  const counts = new Map();
-  for (const p of state.photos) counts.set(p.species || '', (counts.get(p.species || '') || 0) + 1);
-  const entries = [...counts.entries()].sort((a, b) => label(a[0]).localeCompare(label(b[0])));
-  function label(key) {
-    return key ? state.species[key]?.common || key : 'Scenery';
-  }
-  const chip = (key, text, n) =>
-    h('button', { class: 'chip', type: 'button', 'aria-pressed': String(state.filter === key), onclick: () => setFilter(key) }, text, h('span', { class: 'n', text: n }));
-  $('#filters').replaceChildren(chip('all', 'All', state.photos.length), ...entries.map(([k, n]) => chip(k, label(k), n)));
+const speciesLabel = (key) => (key ? state.species[key]?.common || key : 'Scenery');
+// "Prospect Park, Boathouse" is a spot within the park "Prospect Park".
+const parkOf = (p) => locName(p).split(',')[0].trim();
+const byName = (a, b) => a.localeCompare(b);
+
+// Each dropdown is one test. "all" always passes.
+const matches = {
+  species: (p, v) => (p.species || '') === v,
+  location: (p, v) => (v === 'none' ? !hasLoc(p) : v.startsWith('park:') ? hasLoc(p) && parkOf(p) === v.slice(5) : locName(p) === v.slice(5)),
+  date: (p, v) => (p.date || '').startsWith(v), // v is a month (YYYY-MM) or a day (YYYY-MM-DD)
+};
+// Photos passing every filter, optionally ignoring one (used to count that dropdown's options).
+const filtered = (skip) =>
+  state.photos.filter((p) => Object.entries(state.filters).every(([k, v]) => k === skip || v === 'all' || matches[k](p, v)));
+
+// Lists are already newest first, and sort() is stable, so ties stay newest first.
+const sorters = {
+  newest: null,
+  oldest: (a, b) => (a.date || '').localeCompare(b.date || ''),
+  location: (a, b) => hasLoc(b) - hasLoc(a) || byName(locName(a) || '', locName(b) || ''),
+  species: (a, b) => byName(speciesLabel(a.species), speciesLabel(b.species)),
+};
+
+// Options only list what exists under the other filters, so no choice leads to an empty gallery.
+function fillSelect(key, allText, build) {
+  const pool = filtered(key);
+  const selected = state.filters[key];
+  const option = (value, text) => {
+    const n = value === 'all' ? pool.length : pool.filter((p) => matches[key](p, value)).length;
+    return n || value === selected ? h('option', { value }, `${text} (${n})`) : null;
+  };
+  const sel = $(`#f-${key}`);
+  sel.replaceChildren(...[option('all', allText), ...build(option)].filter(Boolean));
+  sel.value = selected;
+  sel.classList.toggle('active', selected !== 'all');
 }
 
-function setFilter(key) {
-  state.filter = key;
+const group = (label, options) => {
+  const list = options.filter(Boolean);
+  return list.length ? h('optgroup', { label }, ...list) : null;
+};
+
+function renderFilters() {
+  const unique = (list) => [...new Set(list)];
+
+  fillSelect('species', 'All species', (option) =>
+    unique(state.photos.map((p) => p.species || ''))
+      .sort((a, b) => byName(speciesLabel(a), speciesLabel(b)))
+      .map((k) => option(k, speciesLabel(k))));
+
+  fillSelect('location', 'All locations', (option) => {
+    const located = state.photos.filter(hasLoc);
+    const parks = unique(located.map(parkOf)).sort(byName).map((park) => {
+      const spots = unique(located.filter((p) => parkOf(p) === park).map(locName)).sort(byName);
+      if (spots.length === 1) return option(`spot:${spots[0]}`, spots[0]);
+      return group(park, [
+        option(`park:${park}`, `All of ${park}`),
+        ...spots.map((n) => option(`spot:${n}`, n === park ? `${park} (general)` : n.slice(n.indexOf(',') + 1).trim())),
+      ]);
+    });
+    return [...parks, located.length < state.photos.length ? option('none', 'Not yet added') : null];
+  });
+
+  fillSelect('date', 'All dates', (option) => {
+    const days = unique(state.photos.map((p) => (p.date || '').slice(0, 10)).filter(Boolean)).sort().reverse();
+    return unique(days.map((d) => d.slice(0, 7))).map((month) => {
+      const name = fmtDate(`${month}-01T00:00`, { month: 'long', year: 'numeric' });
+      return group(name, [
+        option(month, `All of ${name}`),
+        // T00:00 makes this local time; a bare date would be read as UTC and show the day before.
+        ...days.filter((d) => d.startsWith(month)).map((d) => option(d, fmtDate(`${d}T00:00`, { weekday: 'short', month: 'short', day: 'numeric' }))),
+      ]);
+    });
+  });
+
+  const n = filtered().length;
+  const active = Object.values(state.filters).some((v) => v !== 'all');
+  $('#f-count').textContent = active ? `Showing ${n} of ${state.photos.length} photos` : `${n} photos`;
+  $('#f-reset').hidden = !active;
+}
+
+function resetFilters() {
+  for (const k of Object.keys(state.filters)) state.filters[k] = 'all';
+}
+
+function update() {
   renderFilters();
   renderGrid();
 }
 
+// Used by the field guide: show every photo of one species.
+function showSpecies(key) {
+  resetFilters();
+  state.filters.species = key;
+  update();
+}
+
+function wireFilters() {
+  for (const k of Object.keys(state.filters)) {
+    $(`#f-${k}`).addEventListener('change', (e) => { state.filters[k] = e.target.value; update(); });
+  }
+  const sort = $('#f-sort');
+  state.sort = sort.value; // browsers can restore the previous choice on reload
+  sort.addEventListener('change', () => { state.sort = sort.value; renderGrid(); });
+  $('#f-reset').addEventListener('click', () => { resetFilters(); update(); $('#f-species').focus(); });
+}
+
 function renderGrid() {
-  state.visible = state.filter === 'all' ? state.photos : state.photos.filter((p) => (p.species || '') === state.filter);
+  const list = filtered();
+  state.visible = sorters[state.sort] ? list.sort(sorters[state.sort]) : list;
   $('#grid').replaceChildren(
     ...state.visible.map((p) => {
       const s = speciesOf(p);
@@ -311,7 +401,7 @@ function renderGuide() {
             h(
               'span',
               { class: 'row' },
-              h('button', { class: 'linkbtn', type: 'button', text: `View photos (${photos.length})`, onclick: () => { setFilter(key); $('#gallery').scrollIntoView(); } }),
+              h('button', { class: 'linkbtn', type: 'button', text: `View photos (${photos.length})`, onclick: () => { showSpecies(key); $('#gallery').scrollIntoView(); } }),
               ' · ',
               h('a', { href: guideUrl(s), target: '_blank', rel: 'noopener', text: 'All About Birds ↗' }),
             ),
@@ -439,8 +529,8 @@ addEventListener('scroll', () => bar.classList.toggle('solid', scrollY > 80), { 
 try {
   await load();
   renderSite();
-  renderFilters();
-  renderGrid();
+  wireFilters();
+  update();
   renderGuide();
   renderMap();
   wireLightbox();

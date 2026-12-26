@@ -40,7 +40,23 @@
     <section class="section" id="gallery">
       <div class="section-head">
         <h2>Gallery</h2>
-        <div class="chips" id="filters" role="toolbar" aria-label="Filter by species"></div>
+        <div class="filters" role="group" aria-label="Filter and sort photos">
+          <label>Species <select id="f-species"></select></label>
+          <label>Location <select id="f-location"></select></label>
+          <label>Date <select id="f-date"></select></label>
+          <label>Sort by
+            <select id="f-sort">
+              <option value="newest">Newest first</option>
+              <option value="oldest">Oldest first</option>
+              <option value="location">Location (A–Z)</option>
+              <option value="species">Species (A–Z)</option>
+            </select>
+          </label>
+          <div class="filter-status">
+            <span class="muted" id="f-count" role="status"></span>
+            <button class="linkbtn" id="f-reset" type="button" hidden>Clear filters</button>
+          </div>
+        </div>
       </div>
       <div class="masonry" id="grid"></div>
     </section>

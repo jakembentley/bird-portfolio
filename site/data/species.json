@@ -340,7 +340,7 @@
     "weight": "1.1–1.8 lb",
     "status": "Least Concern",
     "habitat": "This is a bird of open wetlands, such as wet grasslands or marshes with some emergent vegetation. It breeds in large areas of Eurasia, western North America, and the Great Lakes region of the United States.",
-    "diet": "",
+    "diet": "Northern shovelers feed by dabbling for plant food, often by swinging their bills from side to side and using the bill to strain food from the water.",
     "summary": "The northern shoveler, often known simply as the shoveler where other related species do not occur, is a common and widespread duck. It breeds in northern areas of Europe and throughout the Palearctic and across most of North America, and winters in southern Europe, the Indian subcontinent, Southeast Asia, Central America, the Caribbean, and northern South America. It is a rare vagrant to Australia.",
     "facts": [],
     "aliases": [],
@@ -404,7 +404,7 @@
     "wingspan": "20–24 in",
     "weight": "2.8–5.0 oz",
     "status": "Least Concern",
-    "habitat": "",
+    "habitat": "American kestrels are found in a wide variety of habitats, including grasslands, meadows, deserts and other open to semi-open regions. A kestrel's habitat must include perches, open space for hunting, and cavities for nesting (whether natural or man-made).",
     "diet": "American kestrels feed largely on small animals such as grasshoppers, crickets, butterflies, moths, dragonflies, beetles, lizards, mice, voles, shrews, frogs, and small birds. The kestrel has also been reported to have killed scorpions, snakes, bats, and squirrels.",
     "summary": "The American kestrel is the smallest and most common falcon in the Americas. Though it has been called the American \"sparrow hawk\", this now obsolete vernacular name is a misnomer; the American kestrel is a true falcon, while neither the Eurasian sparrowhawk nor the other species called sparrowhawks are in the family Falconidae, hence only very distantly related to the American kestrel. It has a roughly two-to-one range in size over subspecies and sex, varying in size from about the weight of a blue jay to a mourning dove.",
     "facts": [],
@@ -439,7 +439,7 @@
     "weight": "0.42–1.87 oz",
     "status": "Least Concern",
     "habitat": "Though a habitat generalist, the song sparrow favors brushland and marshes, including salt marshes across most of Canada and the United States. They also thrive in human dominated areas such as in suburbs, agricultural fields, and along roadsides.",
-    "diet": "",
+    "diet": "They eat mainly insects and seeds.",
     "summary": "The song sparrow is a medium-sized New World sparrow. Among the native sparrows in North America, it is easily one of the most abundant, variable, and adaptable species.",
     "facts": [],
     "aliases": [],
@@ -451,42 +451,51 @@
     "common": "Dark-eyed Junco",
     "scientific": "Junco hyemalis",
     "family": "Passerellidae",
-    "length": "",
-    "wingspan": "",
-    "weight": "",
+    "length": "5.1–6.9 in",
+    "wingspan": "7.1–9.8 in",
+    "weight": "0.63–1.06 oz",
     "status": "Least Concern",
-    "habitat": "",
-    "diet": "",
+    "habitat": "The dark-eyed junco's breeding habitat is coniferous or mixed forest areas throughout North America. In otherwise optimal conditions it also utilizes other habitats, but at the southern margin of its range it can only persist in its favorite habitat.",
+    "diet": "They mainly eat seeds and insects, with seeds comprising three quarters of their year-round diet. However, during the breeding season, insects comprise nearly half of the diet of adult dark-eyed juncos.",
     "summary": "The dark-eyed junco is a species of junco, a group of small, grayish New World sparrows. The species is common across much of temperate North America and in summer it ranges far into the Arctic. It is a variable species, much like the related fox sparrow, and its systematics are still not completely resolved.",
     "facts": [],
-    "aliases": []
+    "aliases": [],
+    "sources": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Dark-eyed_junco"
+    }
   },
   "wood-duck": {
     "common": "Wood Duck",
     "scientific": "Aix sponsa",
     "family": "Anatidae",
-    "length": "",
-    "wingspan": "",
-    "weight": "",
+    "length": "19–21 in",
+    "wingspan": "29 in",
+    "weight": "16.0–30.4 oz",
     "status": "Least Concern",
-    "habitat": "",
-    "diet": "",
+    "habitat": "The birds are year-round residents in parts of its southern range, but the northern populations migrate south for the winter. They overwinter in the southern United States near the Atlantic Coast. 75% of the wood ducks in the Pacific Flyway are non-migratory.",
+    "diet": "Wood ducks feed by dabbling (feeding from the surface rather than diving underwater) or grazing on land. They mainly eat berries, acorns, and seeds, but also insects, making them omnivores. They are able to crush acorns after swallowing them within their gizzard.",
     "summary": "The wood duck or Carolina duck is a partially migratory species of perching duck found in North America. The male is one of the most colorful North American waterfowls.",
     "facts": [],
-    "aliases": []
+    "aliases": [],
+    "sources": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Wood_duck"
+    }
   },
   "european-starling": {
     "common": "European Starling",
-    "scientific": "",
-    "family": "",
-    "length": "",
-    "wingspan": "",
-    "weight": "",
-    "status": "",
-    "habitat": "",
-    "diet": "",
-    "summary": "",
+    "scientific": "Sturnus vulgaris",
+    "family": "Sturnidae",
+    "length": "7.5–9.1 in",
+    "wingspan": "12–17 in",
+    "weight": "2.0–3.6 oz",
+    "status": "Least Concern",
+    "habitat": "The global population of common starlings was estimated to be 310 million individuals in 2004, occupying a total area of 8,870,000 km2 (3,420,000 sq mi).",
+    "diet": "The common starling is largely insectivorous and feeds on both pest and other arthropods. The food range includes spiders, crane flies, moths, mayflies, dragonflies, damsel flies, grasshoppers, earwigs, lacewings, caddisflies, flies, beetles, sawflies, bees, wasps and ants.",
+    "summary": "The common starling, also known simply as the starling in Great Britain and Ireland, and as the European starling in North America, is a medium-sized passerine bird in the starling family, Sturnidae. It is about 20 cm (8 in) long and has glossy black plumage with a metallic sheen, which is speckled with white at some times of the year. The legs are pink and the bill is black in winter and yellow in summer; young birds have browner plumage than the adults.",
     "facts": [],
-    "aliases": []
+    "aliases": [],
+    "sources": {
+      "wikipedia": "https://en.wikipedia.org/wiki/Common_starling"
+    }
   }
 }
